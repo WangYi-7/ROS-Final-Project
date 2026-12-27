@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
+import os
 from openai import OpenAI
 import rospy
 from std_msgs.msg import String
 
-api_key = "sk-aTDemqxcD49oRFND5oeoSRbVaQSNtt10eRUgWTDiQ4xBsZZn"
+api_key = os.environ["MOONSHOT_API_KEY"]
 base_url = "https://api.moonshot.cn/v1"
 
 class LLM(OpenAI):
